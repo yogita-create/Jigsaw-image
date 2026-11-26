@@ -1,6 +1,6 @@
 🧩 **Jigsaw Puzzle Game**
 
-A fully responsive and interactive Jigsaw Puzzle Game designed to deliver a seamless user experience across **mobile, tablet, and desktop platforms**. The application focuses on smooth UI interactions, efficient puzzle logic, and engaging gameplay.
+A fully responsive and interactive Jigsaw Puzzle Game designed to deliver a seamless user experience across **mobile, tablet, and desktop platforms**. The application focuses on smooth UI interactions, efficient puzzle logic, and engaging gameplay.🎉😊
 
 🚀 Key Highlights
 
